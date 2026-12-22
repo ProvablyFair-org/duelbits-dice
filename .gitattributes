@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.webp binary
+evidence/history/2022-02-17-announcement.txt -text

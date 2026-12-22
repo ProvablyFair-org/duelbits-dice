@@ -1,0 +1,22 @@
+run,nonce,ticket,won,paid_cents,source,receipt_screenshot
+A1,1,5984,false,0,transcribed_from_screenshot,first-under-5000-roll.jpg first-under-5000-history.jpg
+A2,2,8333,false,0,transcribed_from_screenshot,first-over-9999-roll.jpg first-over-9999-history.jpg first-over-9999-round.jpg
+B1,1,759,,,transcribed_from_bet_log,
+B1,2,7186,,,transcribed_from_bet_log,
+B1,3,8277,,,transcribed_from_bet_log,
+B1,4,5138,,,transcribed_from_bet_log,
+B1,5,530,,,transcribed_from_bet_log,
+B1,6,438,,,transcribed_from_bet_log,
+B1,7,7544,,,transcribed_from_bet_log,
+B1,8,1991,,,transcribed_from_bet_log,
+B1,9,9316,,,transcribed_from_bet_log,
+B1,10,9288,,,transcribed_from_bet_log,
+C1,3248,5050,false,0,transcribed_from_server_response,over-5050-tie-roll.png over-5050-tie-round.png
+D1,122,6000,false,0,transcribed_from_bet_log,
+D1,4558,8000,false,0,transcribed_from_later_history,
+E1,1828,6000,false,0,transcribed_from_server_response,
+F1,762,6000,false,0,transcribed_from_server_response,
+G1,1,6365,false,0,transcribed_from_server_response,
+G2,2,8766,false,0,transcribed_from_server_response,
+G3,3,780,false,0,transcribed_from_server_response,
+G4,2390,2000,false,0,transcribed_from_server_response,between-2000-6950-roll.jpg between-2000-6950-round.jpg

@@ -1,0 +1,184 @@
+[
+  {
+    "captured_utc": "2022-02-16T11:57:22Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "comparison",
+    "url": "https://web.archive.org/web/20220216115722id_/https://duelbits.com/static/js/main.6f515fe7.chunk.js",
+    "catalog_url": "https://web.archive.org/cdx/search/cdx?url=duelbits.com%2Fstatic%2Fjs%2Fmain.6f515fe7.chunk.js&output=json&filter=statuscode:200",
+    "bytes": 1799029,
+    "sha256": "b980612b574b53e6ee98629e013aaf3592f7fecf63e26e375be883ed9c4363de",
+    "archive_payload_digest": "ZHPBNO4EH25XKQOIHREDAQLGHO45NWS4",
+    "absent_literals": [
+      "generateDiceTicket",
+      "Over:return 1e4-e[0]",
+      "typing:99.99",
+      "\"/dice\""
+    ],
+    "offsets_in_decoded_bytes": {
+      "generateDuelTicket": 1303701
+    }
+  },
+  {
+    "captured_utc": "2022-02-17T21:41:25Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "game_page",
+    "url": "https://web.archive.org/web/20220217214125id_/https://duelbits.com/dice",
+    "catalog_url": "https://web.archive.org/cdx/search/cdx?url=duelbits.com%2Fdice&output=json&filter=statuscode:200",
+    "bytes": 7554,
+    "sha256": "61fcb260b35371d6bc5eeb1e865f5fdb5664417d51d213d7e49b0cd17707323c",
+    "archive_payload_digest": "NVXWZARYOS2YWOD6DEVL7O2OZO4ONU3R",
+    "offsets_in_decoded_bytes": {
+      "/static/js/main.63eda138.chunk.js": 7115
+    }
+  },
+  {
+    "captured_utc": "2022-02-17T21:42:17Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://web.archive.org/web/20220217214217id_/https://duelbits.com/static/js/main.63eda138.chunk.js",
+    "catalog_url": "https://web.archive.org/cdx/search/cdx?url=duelbits.com%2Fstatic%2Fjs%2Fmain.63eda138.chunk.js&output=json&filter=statuscode:200",
+    "bytes": 1891607,
+    "sha256": "f95a7e139b42dbee71b45706a251c238ad2e55f712d816a63a67a8b38c0a8ca6",
+    "archive_payload_digest": "DOBKFQPYZULLEEAGFZBZ4P5ELISSLGCJ",
+    "offsets_in_decoded_bytes": {
+      "Under:return e[0]": 534111,
+      "Over:return 1e4-e[0]": 534137,
+      "BetweenOuter:return e[0]+(1e4-e[1])": 534166,
+      "BetweenInner:return Math.abs(e[0]-e[1])": 534210,
+      "DoubleBetween:return Math.abs(e[0]-e[1])+Math.abs(e[2]-e[3])": 534258,
+      "100/(1.01*e)": 534343,
+      "generateDiceTicket": 1330548,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 1330684,
+      "parseInt((100*e.squareValue).toFixed(0))": 1460982,
+      "i.ticket/100,i.won,i.payout/100": 1461616,
+      "xe.Over,{maxValues:{dragging:k,typing:99.99}": 1489395,
+      "firstMaxValue:x[1]-.01": 1492731,
+      "secondMinValue:x[0]+.01": 1492813,
+      "firstMaxValue:x[t]-.01": 1493101,
+      "secondMinValue:x[e]+.01": 1493210,
+      "maxValue:9900.99": 1495474,
+      "maxValue:j()[a.gameMode].maxValues.typing": 1495804,
+      "ticket:e.ticket/100": 1500926
+    }
+  },
+  {
+    "captured_utc": "2022-12-02T05:01:32Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://web.archive.org/web/20221202050132id_/https://duelbits.com/static/js/main.f7b72c94.chunk.js",
+    "catalog_url": "https://web.archive.org/cdx/search/cdx?url=duelbits.com%2Fstatic%2Fjs%2Fmain.f7b72c94.chunk.js&output=json&filter=statuscode:200",
+    "bytes": 2585934,
+    "sha256": "415496bddd11a404eec41199157cf9c1062b636b6cf44c0f407d5e57c667a1bc",
+    "archive_payload_digest": "3OSYKSR262E4CKU2UJESRS2WG3IRDCNN",
+    "offsets_in_decoded_bytes": {
+      "Under:return e[0]": 463238,
+      "Over:return 1e4-e[0]": 463263,
+      "BetweenOuter:return e[0]+(1e4-e[1])": 463291,
+      "BetweenInner:return Math.abs(e[0]-e[1])": 463334,
+      "DoubleBetween:return Math.abs(e[0]-e[1])+Math.abs(e[2]-e[3])": 463381,
+      "100/(1.01*e)": 463465,
+      "generateDiceTicket": 1686854,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 1686990,
+      "parseInt((100*e.squareValue).toFixed(0))": 1820191,
+      "l.ticket/100,l.won,l.payout/100": 1820473,
+      "Z.Over,{maxValues:{dragging:V,typing:99.99}": 1849041,
+      "firstMaxValue:R[1]-.02": 1852641,
+      "secondMinValue:R[0]+.02": 1852723,
+      "firstMaxValue:R[t]-.02": 1853012,
+      "secondMinValue:R[e]+.02": 1853121,
+      "maxValue:9900.99": 1855544,
+      "maxValue:U()[a.gameMode].maxValues.typing": 1855878,
+      "ticket:e.ticket/100": 1861142
+    }
+  },
+  {
+    "captured_utc": "2023-08-03T23:51:27Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://web.archive.org/web/20230803235127id_/https://duelbits.com/static/js/main.25223c06.chunk.js",
+    "catalog_url": "https://web.archive.org/cdx/search/cdx?url=duelbits.com%2Fstatic%2Fjs%2Fmain.25223c06.chunk.js&output=json&filter=statuscode:200",
+    "bytes": 2515736,
+    "sha256": "679262bd97e775f076e663e961e83478b614c96a80324e0dafb435094c396f66",
+    "archive_payload_digest": "YJBQDWJCQQWDVRUCXLKDDZLN2UM7MVWE",
+    "offsets_in_decoded_bytes": {
+      "ticket:e.ticket/100": 429315,
+      "Over:return 1e4-e[0]": 962201,
+      "100/(1.01*e)": 962409,
+      "generateDiceTicket": 2210928,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 2211064
+    }
+  },
+  {
+    "captured_utc": "2024-01-12T17:41:32Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://web.archive.org/web/20240112174132id_/https://duelbits.com/static/js/main.c9c889de.chunk.js",
+    "catalog_url": "https://web.archive.org/cdx/search/cdx?url=duelbits.com%2Fstatic%2Fjs%2Fmain.c9c889de.chunk.js&output=json&filter=statuscode:200",
+    "bytes": 3114313,
+    "sha256": "43096a31bba9e44559cffb90e8648cd2f440bffa062ee2f6bdbff554f3bbba4e",
+    "archive_payload_digest": "O3F2AETMRZGDLAVKVI5RYT2B4Y7ZM57Y",
+    "offsets_in_decoded_bytes": {
+      "Over:return 1e4-e[0]": 800402,
+      "100/(1.01*e)": 800594,
+      "ticket:e.ticket/100": 2506728,
+      "generateDiceTicket": 3004984,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 3005120
+    }
+  },
+  {
+    "captured_utc": "2024-11-19T23:19:57Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://arquivo.pt/noFrame/replay/20241119231957id_/https://duelbits.com/static/js/main.fb1acfab.chunk.js",
+    "bytes": 2742756,
+    "sha256": "4eb97e7585d741f036e1564de4540af74699c53e0a1c43110ee00b7ac47dcd9a",
+    "archive_payload_digest": "HR5RIK55GPMK5VMG676WSFTYBAUEEOD3",
+    "offsets_in_decoded_bytes": {
+      "ticket:e.ticket/100": 681142,
+      "Over:return 1e4-e[0]": 1099895,
+      "100/(1.01*e)": 1100087
+    }
+  },
+  {
+    "captured_utc": "2025-03-05T08:14:28Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://arquivo.pt/noFrame/replay/20250305081428id_/https://duelbits.com/static/js/main.e839a954.chunk.js",
+    "bytes": 3308587,
+    "sha256": "2bf2a840440b17e82f1adc23c5db3e3fcfc511982e5b1b49133d429c18f03c4a",
+    "archive_payload_digest": "ONLCKSUXJQNOFBV2ZYRL3KKVSNIZ6ASC",
+    "offsets_in_decoded_bytes": {
+      "ticket:e.ticket/100": 838341,
+      "Over:return 1e4-e[0]": 1332007,
+      "100/(1.01*e)": 1332199
+    }
+  },
+  {
+    "captured_utc": "2025-09-20T21:15:52Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://arquivo.pt/noFrame/replay/20250920211552id_/https://duelbits.com/static/js/main.f2849b03.chunk.js",
+    "bytes": 3578840,
+    "sha256": "61d509f4879e92aef8bab0ea0b15a0f87bb0a01107bfa59eb2f9b5b9078b771e",
+    "archive_payload_digest": "CDLZ7BMACREOETUMJFVW3TTGR6I2QAXN",
+    "offsets_in_decoded_bytes": {
+      "ticket:e.ticket/100": 1004363,
+      "Over:return 1e4-e[0]": 1468078,
+      "100/(1.01*e)": 1468270
+    }
+  },
+  {
+    "captured_utc": "2025-12-25T08:58:16Z",
+    "retrieved_utc_date": "2026-12-16",
+    "kind": "dice_client",
+    "url": "https://arquivo.pt/noFrame/replay/20251225085816id_/https://duelbits.com/static/js/main.531f65b9.chunk.js",
+    "bytes": 3770805,
+    "sha256": "722b11f33f1c708f3aac9df3a8c0c5164b69b84613e3d9bd4bdff17e22d6eac0",
+    "archive_payload_digest": "WLIQ7BA7NDJ4LXB5EDBUF2DDOPTH5UFC",
+    "offsets_in_decoded_bytes": {
+      "ticket:e.ticket/100": 1031102,
+      "Over:return 1e4-e[0]": 1624754,
+      "100/(1.01*e)": 1624946
+    }
+  }
+]

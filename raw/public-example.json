@@ -1,0 +1,11 @@
+{
+  "source": "Duelbits published verifier example, reproduced in evidence/verifier.jpg",
+  "server_seed": "04093dcb0d2790612ecd6d9837e2e3c6144f30f16bf560357ecc14ac0f0236e3",
+  "client_seed": "my client seed",
+  "examples": [
+    {"nonce": 1, "ticket": 9288},
+    {"nonce": 4918, "ticket": 9999},
+    {"nonce": 9669, "ticket": 0},
+    {"nonce": 25574, "ticket": 9998}
+  ]
+}

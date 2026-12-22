@@ -1,0 +1,40 @@
+{
+  "scope": "Player-supplied grouped records. No operator ledger authentication.",
+  "all_bets_in_file": {
+    "bets": 92482,
+    "staked_cents": 43690303,
+    "wins": 19,
+    "paid_cents": 34464064,
+    "rolls_9999": 15,
+    "net_loss_cents": 9226239
+  },
+  "over": {
+    "bets": 42901,
+    "staked_cents": 18642853,
+    "wins": 2,
+    "paid_cents": 2925292,
+    "rolls_9999": 9,
+    "net_loss_cents": 15717561
+  },
+  "over_99_99": {
+    "bets": 36029,
+    "staked_cents": 15875953,
+    "wins": 0,
+    "paid_cents": 0,
+    "rolls_9999": 8,
+    "net_loss_cents": 15875953
+  },
+  "proposal": {
+    "count": 8,
+    "staked_cents": 3494,
+    "gross_cents": 34594056
+  },
+  "conditional": {
+    "assumption": "If ties lost on Over 99.98 and 99.89, with no binding caps or prior credits.",
+    "bets": 6872,
+    "over_99_98_cents": 804157,
+    "over_99_89_cents": 102835,
+    "additional_cents": 906992,
+    "total_cents": 35501048
+  }
+}

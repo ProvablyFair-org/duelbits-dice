@@ -1,0 +1,12 @@
+sample,mode,limits,stake_cents,bets,model_wins,viewed,viewed_wins,shown_gross_cents_on_win
+original,Over,50.50,10,3248,1573,170,82,20
+original,DoubleBetween,20.00 40.00 60.00 80.00,10,4558,1859,249,94,24
+original,Outside,40.00 60.00,10,1828,1478,99,81,12
+original,Between,40.00 60.00,10,762,139,52,7,49
+original,Between,20.00 69.50,10,2387,1294,128,67,20
+original,Between,49.99 50.01,10,1,0,1,0,
+original,Outside,0.01 99.99,10,1,0,1,0,
+original,DoubleBetween,20.00 20.02 60.00 60.02,10,1,0,1,0,
+additional,Over,50.50,10,4506,2291,230,118,20
+additional,Under,50.00,10,1,0,1,0,
+additional,Over,99.99,10,1,0,1,0,

@@ -1,0 +1,105 @@
+Public example | generated tickets only
+Nonce     1  roll 92.88
+Nonce  4918  roll 99.99
+Nonce  9669  roll 00.00
+Nonce 25574  roll 99.98
+
+Over | theoretical values before currency rounding and limits
+Target  Priced  Above   Quote (x)   Win %      RTP %    Edge %   Loss / $1k   Extra vs $10
+ 50.50    4950   4949      2.0002  49.489968   98.9898    1.0102       10.10          0.10
+ 99.00     100     99     99.0099   0.989998   98.0196    1.9804       19.80          9.80
+ 99.89      11     10    900.0900   0.100000   90.0088    9.9912       99.91         89.91
+ 99.95       5      4  1,980.1980   0.040000   79.2078   20.7922      207.92        197.92
+ 99.98       2      1  4,950.4950   0.010000   49.5049   50.4951      504.95        494.95
+ 99.99       1      0  9,900.9901   0.000000    0.0000  100.0000    1,000.00        990.00
+
+Five modes | 16 Dec 2026 controls | exact limits assumed to lose
+Under 0.01 | 1 winning roll | 0.00
+Over 99.99 | 0 winning rolls | none
+Outside 0.01-99.99 | 1 winning roll | 0.00
+Between 49.99-50.01 | 1 winning roll | 50.00
+Double Between 20.00-20.02 and 60.00-60.02 | 2 winning rolls | 20.01, 60.01
+
+17 Feb 2022 | constructed examples only | acceptance and settlement unknown
+Between 50.00-50.01 | implied 0.01% at 9,900.9901x | all endpoints lose | 0 winners | one end per range wins | 1
+Double Between 20.00-20.01 and 60.00-60.01 | implied 0.02% at 4,950.4950x | all endpoints lose | 0 winners | one end per range wins | 2
+
+Test account | five observed range limit losses and three separate narrow bets
+Between lost at a lower and an upper limit on two different settings.
+The recorded Outside bet lost at 60.00. Its lower limit remains untested.
+On Double Between, both ends of the upper interval lost on the same setting.
+
+Between 20.00-69.50 | priced 4950 | 49.50% | 2.000200x
+Observed losses at 20.00
+Untested limits on this setting 69.50
+Paying limits | none | 4949 winners | chance 49.490031% | RTP 98.989961% | edge 1.010039% | loss per $1,000 = $10.10
+Paying limits | 69.50 | 4950 winners | chance 49.500031% | RTP 99.009963% | edge 0.990037% | loss per $1,000 = $9.90
+
+Between 40.00-60.00 | priced 2000 | 20.00% | 4.950495x
+Observed losses at 60.00
+Untested limits on this setting 40.00
+Paying limits | none | 1999 winners | chance 19.990013% | RTP 98.960458% | edge 1.039542% | loss per $1,000 = $10.40
+Paying limits | 40.00 | 2000 winners | chance 20.000013% | RTP 99.009963% | edge 0.990037% | loss per $1,000 = $9.90
+
+Outside 40.00-60.00 | priced 8000 | 80.00% | 1.237624x
+Observed losses at 60.00
+Untested limits on this setting 40.00
+Paying limits | none | 7999 winners | chance 79.989987% | RTP 98.997509% | edge 1.002491% | loss per $1,000 = $10.02
+Paying limits | 40.00 | 8000 winners | chance 79.999987% | RTP 99.009885% | edge 0.990115% | loss per $1,000 = $9.90
+
+Double Between 20.00-40.00 and 60.00-80.00 | priced 4000 | 40.00% | 2.475248x
+Observed losses at 60.00 and 80.00
+Untested limits on this setting 20.00 and 40.00
+Both 20.00 and 40.00 must pay to reach 4,000 winners.
+Paying limits | none | 3998 winners | chance 39.980009% | RTP 98.960418% | edge 1.039582% | loss per $1,000 = $10.40
+Paying limits | 20.00 | 3999 winners | chance 39.990009% | RTP 98.985170% | edge 1.014830% | loss per $1,000 = $10.15
+Paying limits | 40.00 | 3999 winners | chance 39.990009% | RTP 98.985170% | edge 1.014830% | loss per $1,000 = $10.15
+Paying limits | 20.00 and 40.00 | 4000 winners | chance 40.000009% | RTP 99.009923% | edge 0.990077% | loss per $1,000 = $9.90
+
+Between 49.99-50.01 | priced 2 | 0.02% | 4,950.495050x
+Duelbits accepted our bet. We have no result on a limit at this setting.
+Rolls if all endpoints lose | 50.00
+If all endpoints lose | 1 winner | chance 0.010000% | RTP 49.504982% | edge 50.495018% | loss per $1,000 = $504.95
+
+Outside 0.01-99.99 | priced 2 | 0.02% | 4,950.495050x
+Duelbits accepted our bet. We have no result on a limit at this setting.
+Rolls if all endpoints lose | 0.00
+If all endpoints lose | 1 winner | chance 0.010000% | RTP 49.504982% | edge 50.495018% | loss per $1,000 = $504.95
+
+Double Between 20.00-20.02 and 60.00-60.02 | priced 4 | 0.04% | 2,475.247525x
+Duelbits accepted our bet. We have no result on a limit at this setting.
+Rolls if all endpoints lose | 20.01, 60.01
+If all endpoints lose | 2 winners | chance 0.020000% | RTP 49.504982% | edge 50.495018% | loss per $1,000 = $504.95
+
+Double Between | 18 Dec offer | two inside rolls assumed to pay
+Our Between tests and both upper-interval losses on the wider Double Between bet support two winners here.
+All four limits on this offer remain untested. Two must pay to reach 0.04%.
+Paid limits   Combinations   Winners   Chance   RTP       House edge
+          0              1         2    0.02%   49.50%   50.50%
+          1              4         3    0.03%   74.26%   25.74%
+          2              6         4    0.04%   99.01%   0.99%
+
+Proposed compensation | original price, stake and roll
+Shown   Priced   Proposed   First win    Bets  Recorded wins  Extra wins
+99.99        1      99.98       99.99  36,029              0           8
+99.98        2      99.97       99.98   4,587              1           0
+99.89       11      99.88       99.89   2,285              1           0
+42,901 Over bets, 2 existing wins and 8 additional wins
+
+Eight highest rolls | proposed gross payments at the recorded prices
+3 x $4.32 stake at $42,772.27 gross each = $128,316.81
+1 x $7.83 stake at $77,524.75 gross each = $77,524.75
+1 x $7.00 stake at $69,306.93 gross each = $69,306.93
+2 x $2.00 stake at $19,801.98 gross each = $39,603.96
+1 x $3.15 stake at $31,188.11 gross each = $31,188.11
+Stake total for eight bets $34.94
+Proposed payment on the eight original rolls $345,940.56
+
+Conditional floors | only if the lower Over targets also excluded ties
+Assumes no binding caps or prior credits. No observed ties at either lower target.
+Over    Bets   Possible gross   Missing probability   Conditional floor
+99.98  4,587    $80,415,820.59  429,496/4,294,967,296         $8,041.57
+99.89  2,285    $10,283,528.25  429,496/4,294,967,296         $1,028.35
+Conditional addition for 6,872 lower-target wagers $9,069.92
+The eight-roll proposal already covers the $158,759.53 stake floor.
+Conditional total including the eight rolls $355,010.48

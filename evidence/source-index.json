@@ -1,0 +1,222 @@
+[
+  {
+    "url": "https://web.archive.org/web/20220217214125id_/https://duelbits.com/dice",
+    "sha256": "61fcb260b35371d6bc5eeb1e865f5fdb5664417d51d213d7e49b0cd17707323c",
+    "archive_payload_digest": "NVXWZARYOS2YWOD6DEVL7O2OZO4ONU3R",
+    "bytes": 7554,
+    "notes": "Earliest /dice page located. Links the main file captured 52 seconds later.",
+    "offsets_in_decoded_bytes": {
+      "/static/js/main.63eda138.chunk.js": 7115
+    }
+  },
+  {
+    "url": "https://web.archive.org/web/20220217214217id_/https://duelbits.com/static/js/main.63eda138.chunk.js",
+    "sha256": "f95a7e139b42dbee71b45706a251c238ad2e55f712d816a63a67a8b38c0a8ca6",
+    "archive_payload_digest": "DOBKFQPYZULLEEAGFZBZ4P5ELISSLGCJ",
+    "bytes": 1891607,
+    "notes": "Same standard Dice client includes manual target limit, pricing, bet conversion, server win flag and published verifier. Typed Between and Double Between limits use 0.01 gaps. Server acceptance and endpoint treatment are unknown.",
+    "offsets_in_decoded_bytes": {
+      "Over:return 1e4-e[0]": 534137,
+      "BetweenInner:return Math.abs(e[0]-e[1])": 534210,
+      "DoubleBetween:return Math.abs(e[0]-e[1])+Math.abs(e[2]-e[3])": 534258,
+      "100/(1.01*e)": 534343,
+      "e.winChance=ke(e.diceGameValues[e.gameMode]": 553908,
+      "generateDiceTicket": 1330548,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 1330684,
+      "% 10000": 1330719,
+      "generateDuelTicket": 1338100,
+      "mode:r.gameMode": 1460905,
+      "parseInt((100*e.squareValue).toFixed(0))": 1460982,
+      "i.ticket/100,i.won,i.payout/100": 1461616,
+      "xe.Over,{maxValues:": 1489395,
+      "typing:99.99": 1489426,
+      "U=je(z)": 1492098,
+      "maxValue:98,minValue:.01": 1492491,
+      "firstMaxValue:x[1]-.01": 1492731,
+      "secondMinValue:x[0]+.01": 1492813,
+      "firstMinValue:.01,secondValueIndex:1,secondMinValue:x[0]+2": 1492948,
+      "firstMaxValue:x[t]-.01": 1493101,
+      "secondMinValue:x[e]+.01": 1493210,
+      "maxValue:9900.99": 1495474,
+      "maxValue:j()[a.gameMode].maxValues.typing": 1495804,
+      "q(Z(0,1,!0))": 1496248,
+      "q(Z(2,3,!0))": 1496288,
+      "ticket:e.ticket/100": 1500926
+    }
+  },
+  {
+    "url": "https://web.archive.org/web/20221202050132id_/https://duelbits.com/static/js/main.f7b72c94.chunk.js",
+    "sha256": "415496bddd11a404eec41199157cf9c1062b636b6cf44c0f407d5e57c667a1bc",
+    "archive_payload_digest": "3OSYKSR262E4CKU2UJESRS2WG3IRDCNN",
+    "bytes": 2585934,
+    "notes": "Manual target and maximum multiplier, pricing and published verifier. Typed Between and Double Between limits now use 0.02 gaps. This capture does not establish the exact change date.",
+    "offsets_in_decoded_bytes": {
+      "Over:return 1e4-e[0]": 463263,
+      "BetweenInner:return Math.abs(e[0]-e[1])": 463334,
+      "DoubleBetween:return Math.abs(e[0]-e[1])+Math.abs(e[2]-e[3])": 463381,
+      "100/(1.01*e)": 463465,
+      "generateDiceTicket": 1686854,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 1686990,
+      "typing:99.99": 1849071,
+      "firstMaxValue:R[1]-.02": 1852641,
+      "secondMinValue:R[0]+.02": 1852723,
+      "firstMinValue:.01,secondValueIndex:1,secondMinValue:R[0]+2": 1852858,
+      "firstMaxValue:R[t]-.02": 1853012,
+      "secondMinValue:R[e]+.02": 1853121,
+      "maxValue:9900.99": 1855544,
+      "ticket:e.ticket/100": 1861142
+    }
+  },
+  {
+    "url": "https://web.archive.org/web/20230803235127id_/https://duelbits.com/static/js/main.25223c06.chunk.js",
+    "sha256": "679262bd97e775f076e663e961e83478b614c96a80324e0dafb435094c396f66",
+    "archive_payload_digest": "YJBQDWJCQQWDVRUCXLKDDZLN2UM7MVWE",
+    "bytes": 2515736,
+    "notes": "Pricing and published verifier only. No assertion about allowed targets.",
+    "offsets_in_decoded_bytes": {
+      "Over:return 1e4-e[0]": 962201,
+      "100/(1.01*e)": 962409,
+      "generateDiceTicket": 2210928,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 2211064,
+      "ticket:e.ticket/100": 429315
+    }
+  },
+  {
+    "url": "https://web.archive.org/web/20240112174132id_/https://duelbits.com/static/js/main.c9c889de.chunk.js",
+    "sha256": "43096a31bba9e44559cffb90e8648cd2f440bffa062ee2f6bdbff554f3bbba4e",
+    "archive_payload_digest": "O3F2AETMRZGDLAVKVI5RYT2B4Y7ZM57Y",
+    "bytes": 3114313,
+    "notes": "Pricing and published verifier only. No assertion about allowed targets.",
+    "offsets_in_decoded_bytes": {
+      "Over:return 1e4-e[0]": 800402,
+      "100/(1.01*e)": 800594,
+      "generateDiceTicket": 3004984,
+      "parseInt(hash.substring(0, 8), 16) % 10000": 3005120,
+      "ticket:e.ticket/100": 2506728
+    }
+  },
+  {
+    "url": "https://arquivo.pt/noFrame/replay/20241119231957id_/https://duelbits.com/static/js/main.fb1acfab.chunk.js",
+    "sha256": "4eb97e7585d741f036e1564de4540af74699c53e0a1c43110ee00b7ac47dcd9a",
+    "archive_payload_digest": "HR5RIK55GPMK5VMG676WSFTYBAUEEOD3",
+    "bytes": 2742756,
+    "notes": "Browser pricing only. The corresponding separate verifier was not established for this capture.",
+    "offsets_in_decoded_bytes": {
+      "\"dice-history\"": 680809,
+      "ticket:e.ticket/100": 681142,
+      "Over:return 1e4-e[0]": 1099895,
+      "100/(1.01*e)": 1100087,
+      "@dice/SET_WIN_CHANCE": 1484519,
+      "100-e.winChance": 1484634,
+      "@dice/SET_GAME_VALUES": 1484750
+    }
+  },
+  {
+    "url": "https://arquivo.pt/noFrame/replay/20250305081428id_/https://duelbits.com/static/js/main.e839a954.chunk.js",
+    "sha256": "2bf2a840440b17e82f1adc23c5db3e3fcfc511982e5b1b49133d429c18f03c4a",
+    "archive_payload_digest": "ONLCKSUXJQNOFBV2ZYRL3KKVSNIZ6ASC",
+    "bytes": 3308587,
+    "notes": "Browser pricing only. The corresponding separate verifier was not established for this capture.",
+    "offsets_in_decoded_bytes": {
+      "\"dice-history\"": 838008,
+      "ticket:e.ticket/100": 838341,
+      "Over:return 1e4-e[0]": 1332007,
+      "100/(1.01*e)": 1332199,
+      "@dice/SET_WIN_CHANCE": 1650957,
+      "100-e.winChance": 1651072,
+      "@dice/SET_GAME_VALUES": 1651188
+    }
+  },
+  {
+    "url": "https://arquivo.pt/noFrame/replay/20250920211552id_/https://duelbits.com/static/js/main.f2849b03.chunk.js",
+    "sha256": "61d509f4879e92aef8bab0ea0b15a0f87bb0a01107bfa59eb2f9b5b9078b771e",
+    "archive_payload_digest": "CDLZ7BMACREOETUMJFVW3TTGR6I2QAXN",
+    "bytes": 3578840,
+    "notes": "Browser pricing only. The corresponding separate verifier was not established for this capture.",
+    "offsets_in_decoded_bytes": {
+      "\"dice-history\"": 1004030,
+      "ticket:e.ticket/100": 1004363,
+      "Over:return 1e4-e[0]": 1468078,
+      "100/(1.01*e)": 1468270,
+      "@dice/SET_WIN_CHANCE": 1881720,
+      "100-e.winChance": 1881835,
+      "@dice/SET_GAME_VALUES": 1881951
+    }
+  },
+  {
+    "url": "https://arquivo.pt/noFrame/replay/20251225085816id_/https://duelbits.com/static/js/main.531f65b9.chunk.js",
+    "sha256": "722b11f33f1c708f3aac9df3a8c0c5164b69b84613e3d9bd4bdff17e22d6eac0",
+    "archive_payload_digest": "WLIQ7BA7NDJ4LXB5EDBUF2DDOPTH5UFC",
+    "bytes": 3770805,
+    "notes": "Browser pricing only. The corresponding separate verifier was not established for this capture.",
+    "offsets_in_decoded_bytes": {
+      "\"dice-history\"": 1030769,
+      "ticket:e.ticket/100": 1031102,
+      "Over:return 1e4-e[0]": 1624754,
+      "100/(1.01*e)": 1624946,
+      "@dice/SET_WIN_CHANCE": 2029531,
+      "100-e.winChance": 2029646,
+      "@dice/SET_GAME_VALUES": 2029762
+    }
+  },
+  {
+    "url": "https://duelbits.com/assets/definition-C8qaVnUI.js",
+    "sha256": "889c2bdfb697bb71a2370d177b89f1ad2a94306dead1ae7ea8e9090d3d2be1f0",
+    "archive_payload_digest": null,
+    "bytes": 113179,
+    "notes": "16 December 2026. Over and range pricing, the server win flag and a history display that infers mode from roll, limits and payout. The selector orders Under, Over, Outside, Between and Double Between. Includes target validation and minimum widths.",
+    "offsets_in_decoded_bytes": {
+      "Te=.01,Ee=99.99,De=99.99,Oe=.01,ke=99.99,Ae=.02": 3133,
+      "function He(e){return e===Z.Over?2": 3528,
+      "function Ue(e)": 3608,
+      "e===Z.Under?98:e===Z.Over?De:Ee": 3672,
+      "function Ke(e,t)": 3844,
+      "function qe(e,t,n)": 3899,
+      "let r=e===Z.BetweenInner?Ae:2": 3985,
+      "function Je(e,t,n,r,i)": 4052,
+      "a<.02||o<1||s<.02": 4219,
+      "function Xe(e,t,n)": 4308,
+      "function at(e,t,n,r,i)": 8122,
+      "case Z.Over:return 100-t": 8177,
+      "case Z.BetweenOuter:return n===void": 8202,
+      "case Z.BetweenInner:return n===void": 8252,
+      "case Z.DoubleBetween:return n===void": 8306,
+      "function ot(": 8417,
+      "100/(e*1.01)": 8439,
+      "mt=50": 8915,
+      "case Z.BetweenOuter:return e(": 24389,
+      "function Gn(e,t)": 38104,
+      "function Kn(e)": 38198,
+      "function mr(e,t,n,r,i)": 43241,
+      "d=at(r.mode,o,s,c,u)": 66749,
+      "function Li(": 73626,
+      "e>n&&e<r?Z.BetweenOuter:Z.BetweenInner": 73771,
+      "e>=n?Z.Under:Z.Over": 73864,
+      "function zi(e,t={})": 73933,
+      "isWin:e.won": 74240,
+      "function Vi(": 74808,
+      "i=Li(r,t,n,e.payout)": 74878,
+      "isWin:e.payout>n": 75029,
+      "timestamp:e.timestamp??Date.now()": 75046,
+      "multiplier:e.multiplier,nonce:e.nonce": 75124,
+      "t=ki(e.mode),n={id:e.id,roll:e.roll": 75223,
+      "function Ki(e){return Vi(e)}": 76563,
+      "Gn(o,[...s,...h])": 76982,
+      "var fa=[Z.Under,Z.Over,Z.BetweenOuter,Z.BetweenInner,Z.DoubleBetween]": 84031,
+      "BetweenInner?qe(e,t,n):e===Z.DoubleBetween?Je(e,t,n,i,a):Ke(e,t)": 88693,
+      "Ke(e,t),[e,t,n,i,a]": 88750,
+      "canProceed:F,reason:F?void 0:": 88793
+    }
+  },
+  {
+    "url": "https://duelbits.com/assets/fairness-CU-hcXRI.js",
+    "sha256": "e17cd1e73c4301fca50dac3577e3870f56bd6d000510d5db1503684d069ddc4f",
+    "archive_payload_digest": null,
+    "bytes": 46955,
+    "notes": "16 December 2026. Public verifier example.",
+    "offsets_in_decoded_bytes": {
+      "generateDiceTicket =": 33929,
+      "% 10000": 34103
+    }
+  }
+]

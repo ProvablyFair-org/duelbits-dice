@@ -1,0 +1,5 @@
+mode,target,bets,staked_cents,wins,paid_cents,rolls_9999,ties
+Under,all,49581,25047450,17,31538772,6,6
+Over,9989,2285,1142500,1,450045,0,0
+Over,9998,4587,1624400,1,2475247,1,0
+Over,9999,36029,15875953,0,0,8,8

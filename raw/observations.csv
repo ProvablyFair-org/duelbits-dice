@@ -1,0 +1,9 @@
+mode,lo1,hi1,lo2,hi2,quoted_tickets,observed_loss,kind
+Between,2000,6950,-1,-1,4950,2000,observed_limit
+Between,4000,6000,-1,-1,2000,6000,observed_limit
+Outside,4000,6000,-1,-1,8000,6000,observed_limit
+DoubleBetween,2000,4000,6000,8000,4000,6000,observed_limit
+DoubleBetween,2000,4000,6000,8000,4000,8000,observed_limit
+Between,4999,5001,-1,-1,2,,accepted_setting
+Outside,1,9999,-1,-1,2,,accepted_setting
+DoubleBetween,2000,2002,6000,6002,4,,accepted_setting

@@ -1,0 +1,38 @@
+[
+  {
+    "posted_date": "2022-02-17",
+    "retrieved_utc_date": "2026-12-16",
+    "post_url": "https://x.com/Duelbits/status/1494423591055917057",
+    "kind": "launch_artwork_jpeg",
+    "url": "https://pbs.twimg.com/media/FL1BSNsX0AQzwCp?format=jpg&name=medium",
+    "bytes": 78031,
+    "sha256": "d260e95d37df8c0ae7da82cf4cfc9523b4f8dc1406a64b068084cd50bdc0a5d1"
+  },
+  {
+    "posted_date": "2022-02-17",
+    "retrieved_utc_date": "2026-12-16",
+    "post_url": "https://bitcointalk.org/index.php?topic=5279042.msg59284529#msg59284529",
+    "kind": "forum_html",
+    "url": "https://bitcointalk.org/index.php?topic=5279042.msg59284529#msg59284529",
+    "bytes": 226109,
+    "sha256": "193d60abe63b371839690f6563b5dd0e9d87586be156b03cbd816afa4319e36e",
+    "excerpt": {
+      "byte": 37296,
+      "bytes": 315,
+      "sha256": "5d700a0dbca2697bafdc1a65f72cd3a48e9671982257fd2eeed67e8b2b46ef11"
+    },
+    "offsets_in_decoded_bytes": {
+      "only 1% house edge!": 37503,
+      "https://duelbits.com/dice": 37555
+    }
+  },
+  {
+    "posted_date": "2022-02-19",
+    "retrieved_utc_date": "2026-12-16",
+    "post_url": "https://bitcointalk.org/index.php?topic=5279042.msg59299522#msg59299522",
+    "kind": "comparison_webp",
+    "url": "https://i.imgur.com/j8HBeI8_d.webp?maxwidth=1520&fidelity=grand",
+    "bytes": 37390,
+    "sha256": "d5a26eabdece537b45525b378ad691387570c094041e8e78d27dea1967224ce3"
+  }
+]

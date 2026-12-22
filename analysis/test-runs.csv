@@ -1,0 +1,12 @@
+run,mode,numbers,priced,strict_winners,bets,limit_losses_recorded,wins_if_limits_lose,net_if_limits_lose_cents,recorded_net_cents,net_source
+A1,Under,5000,5000,5000,1,none,0,-10,-10,single_bet
+A2,Over,9999,1,0,1,none,0,-10,-10,single_bet
+B1,Over,5050,4950,4949,4506,none,2291,760,760,balance
+C1,Over,5050,4950,4949,3248,5050@3248,1573,-1020,-1020,bet_log
+D1,DoubleBetween,2000 4000 6000 8000,4000,3998,4558,6000@122 8000@4558,1859,-964,-964,balance
+E1,Outside,4000 6000,8000,7999,1828,6000@1828,1478,-544,-544,bet_log
+F1,Between,4000 6000,2000,1999,762,6000@762,139,-809,-809,bet_log
+G1,Between,4999 5001,2,1,1,none,0,-10,-10,single_bet
+G2,Outside,1 9999,2,1,1,none,0,-10,-10,single_bet
+G3,DoubleBetween,2000 2002 6000 6002,4,2,1,none,0,-10,-10,single_bet
+G4,Between,2000 6950,4950,4949,2387,2000@2390,1294,2010,2010,bet_log

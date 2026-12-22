@@ -1,0 +1,15 @@
+{
+  "server_seed": "e8743fc047362dbb4d763321c7bff39231a0c3ccc66725a99e0be1a07e025499",
+  "server_seed_hash": "ca12b13f9feb688dc3c4931d2e0224713723f9d4d5877bff78b50216f8722a02",
+  "client_seed": "i349pexj",
+  "nonces": [
+    47140,
+    47689,
+    48251,
+    52783,
+    57334,
+    66648,
+    70143,
+    74493
+  ]
+}

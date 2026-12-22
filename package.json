@@ -1,0 +1,13 @@
+{
+  "name": "duelbits-dice-evidence",
+  "version": "1.0.0",
+  "description": "ProvablyFair.org independent review of standard Duelbits Dice",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "setup": "node -e \"if (+process.versions.node.split('.')[0]<18) process.exit(1)\" && python3 -I -c \"import sys; sys.exit(sys.version_info < (3,9))\"",
+    "build": "python3 -I source/independent/check.py --write && python3 -I source/independent/check_runs.py --write",
+    "test": "python3 -I verify.py && node source/verifier/check.mjs"
+  }
+}

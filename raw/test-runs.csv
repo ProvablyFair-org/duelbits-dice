@@ -1,0 +1,12 @@
+run,pair,mode,numbers,quoted_pct,multiplier,stake_cents,win_cents,first_nonce,last_nonce,net_cents,net_source,balance_before_cents,balance_after_cents
+A1,A,Under,5000,50.0000,1.9802,10,,1,1,-10,single_bet,4994,4984
+A2,A,Over,9999,0.0100,9900.9901,10,,2,2,-10,single_bet,4984,4974
+B1,B,Over,5050,49.5000,2.0002,10,20,1,4506,760,balance,4974,5734
+C1,C,Over,5050,49.5000,2.0002,10,20,1,3248,-1020,bet_log,5734,4714
+D1,D,DoubleBetween,2000 4000 6000 8000,40.0000,2.4752,10,24,1,4558,-964,balance,4714,3750
+E1,E,Outside,4000 6000,80.0000,1.2376,10,12,1,1828,-544,bet_log,3750,3206
+F1,F,Between,4000 6000,20.0000,4.9505,10,49,1,762,-809,bet_log,3206,
+G1,G,Between,4999 5001,0.0200,4950.495,10,,1,1,-10,single_bet,,
+G2,G,Outside,1 9999,0.0200,4950.495,10,,2,2,-10,single_bet,,
+G3,G,DoubleBetween,2000 2002 6000 6002,0.0400,2475.2475,10,,3,3,-10,single_bet,,2367
+G4,G,Between,2000 6950,49.5000,2.0002,10,20,4,2390,2010,bet_log,2367,4377
